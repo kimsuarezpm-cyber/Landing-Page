@@ -102,6 +102,7 @@ header nav a,header>a:last-child,.ath-eyebrow,button,label,select,input,footer,f
 .ath-ghost:hover{background:#DFEF00!important;color:#0B0F0E!important;border-color:#DFEF00!important}
 @media (max-width: 760px){.ath-fgrid{grid-template-columns:1fr!important}
 .ath-nav{display:none!important}
+.ath-par-head{flex-wrap:nowrap!important;gap:10px!important}.ath-lang{margin-left:auto!important;margin-right:0!important;padding:0!important;border:0!important}.ath-lang a[aria-current]{display:none}.ath-lang a{padding:8px 10px!important;border:1.5px solid rgba(255,255,255,0.45);background:transparent!important;color:#FFFFFF!important}.ath-lang+.ath-ghost{margin-left:0!important;white-space:nowrap;padding:9px 13px!important;font-size:13px!important}.ath-ghost span{display:none}.ath-par-head>a:first-child img:first-child{height:26px!important}.ath-par-head>a:first-child img:last-child{height:20px!important}.ath-par-head>a:first-child>span{gap:8px!important}
 .ath-ghost{margin-left:auto!important;padding:10px 16px!important;font-size:14px!important}
 header img{height:26px!important}
 header>a:first-child>span{font-size:22px!important}
@@ -162,6 +163,7 @@ header>a:first-child>span{font-size:22px!important}
 <a href="#plataforma" style="color: #FFFFFF; text-decoration: none">Cómo funciona</a>
 <a href="#faq" style="color: #FFFFFF; text-decoration: none">Preguntas</a>
 </nav>
+<span class="ath-lang ath-ui" role="group" aria-label="Idioma" style="display: flex; align-items: center; gap: 2px; margin-right: 14px; padding: 4px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.35); font-size: 13px; font-weight: 700"><a href="#top" lang="es" aria-current="true" style="padding: 6px 11px; border-radius: 999px; text-decoration: none; background: #DFEF00; color: #0B0F0E">ES</a><a href="./en.html" lang="en"  style="padding: 6px 11px; border-radius: 999px; text-decoration: none; background: transparent; color: #FFFFFF">EN</a></span>
 <a href="#lista" class="ath-ghost" style="display: flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; background: transparent; border: 1.5px solid rgba(255,255,255,0.7); color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none">Reservar mi lugar <span aria-hidden="true">→</span></a>
 </header>
 
@@ -465,8 +467,9 @@ header>a:first-child>span{font-size:22px!important}
 </div>
 <div style="max-width: 1320px; margin: 48px auto 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #95a39d">
 <span>© 2026 Athletify, de AWÁ Sports Tech</span>
-<button type="button" onClick="{{openPolicy}}" style="padding: 0; border: 0; background: transparent; color: #95a39d; font: inherit; text-decoration: underline; cursor: pointer">Política de privacidad</button>
+<span style="display: flex; flex-wrap: wrap; gap: 18px"><a href="./privacy/" style="color: #95a39d; text-decoration: underline">Política de privacidad</a><button type="button" onClick="{{openPolicy}}" style="padding: 0; border: 0; background: transparent; color: #95a39d; font: inherit; text-decoration: underline; cursor: pointer">Aviso de la lista de espera</button></span>
 </div>
+<p style="max-width: 1320px; margin: 14px auto 0; font-size: 12px; line-height: 1.55; color: #6f7a76">Polar, WHOOP, Oura, Garmin, Google Health, VALD, Zepp, Huawei, Apple Health y TrainingPeaks son marcas de sus respectivos titulares. Se mencionan solo para indicar integraciones previstas; no implican patrocinio, respaldo ni afiliación con Athletify.</p>
 <div aria-hidden="true" class="ath-disp" style="margin-top: 40px; padding-bottom: 0.14em; font-size: 18vw; line-height: 0.8; color: #DFEF00; white-space: nowrap">Athletify</div>
 </footer>
 
@@ -475,29 +478,37 @@ header>a:first-child>span{font-size:22px!important}
 <div role="dialog" aria-modal="true" aria-label="Política de privacidad" style="position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(11,15,14,0.82); backdrop-filter: blur(6px)">
 <div class="ath-policy" style="position: relative; width: 100%; max-width: 760px; max-height: 88vh; overflow-y: auto; padding: clamp(28px, 4vw, 48px); border-radius: 24px; background: #FFFFFF; color: #0B0F0E; border: 2px solid #0B0F0E; box-shadow: 0 8px 0 #DFEF00; font-size: 15px; line-height: 1.65">
 <button type="button" onClick="{{closePolicy}}" aria-label="Cerrar" class="ath-ui" style="position: sticky; top: 0; float: right; width: 44px; height: 44px; margin: -8px -8px 0 12px; border-radius: 50%; border: 2px solid #0B0F0E; background: #DFEF00; color: #0B0F0E; font-size: 22px; font-weight: 700; cursor: pointer">×</button>
-<span class="ath-ui" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #0B0F0E; color: #DFEF00; font-size: 12px; font-weight: 700">Última actualización: 11 de noviembre de 2026</span>
+<span class="ath-ui" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #0B0F0E; color: #DFEF00; font-size: 12px; font-weight: 700">Última actualización: 1 de diciembre de 2026</span>
 <h2 class="ath-disp" style="margin: 16px 0 8px; font-size: clamp(34px, 5vw, 52px)">Política de privacidad</h2>
-<p style="margin: 0 0 20px; color: #3d4744">Lista de espera de Athletify. Te contamos en simple qué datos te pedimos, para qué los usamos y cómo puedes decidir sobre ellos, según la Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP) y su Reglamento.</p>
+<p style="margin: 0 0 12px; color: #3d4744">Esta política explica, en simple, qué datos recogemos en este sitio (la lista de espera de Athletify), para qué los usamos y cómo puedes decidir sobre ellos. También te adelantamos cómo trataremos los datos de tus dispositivos y apps cuando abra la plataforma.</p>
+<p style="margin: 0 0 20px; color: #3d4744">Aplicamos la Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP) y su Reglamento, y respetamos los derechos que te dé la ley del país donde vives.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">1. Quién es responsable de tus datos</h3>
-<p style="margin: 0">AWA Sports Tech Inc., sociedad constituida en el estado de Delaware, Estados Unidos, titular de Athletify, con domicilio en 2219 Main St., Unit #293, Santa Monica, CA 90405, Estados Unidos. Como tratamos datos de personas en Ecuador, aplicamos la ley ecuatoriana de protección de datos. Para cualquier tema sobre tus datos puedes escribirnos a <b>legal@awasportstech.com</b>.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">2. Qué datos te pedimos</h3>
-<p style="margin: 0">Tu nombre, tu correo, si te anotas como atleta o fan y tu deporte. También guardamos la fecha en que te anotaste, que aceptaste esta política y, si llegaste desde un enlace de nuestras redes o correos, por cuál canal llegaste. No te pedimos datos de salud, de rendimiento ni datos sensibles.</p>
+<p style="margin: 0">AWA Sports Tech Inc., sociedad constituida en el estado de Delaware, Estados Unidos, titular de Athletify, con domicilio en 2219 Main St., Unit #293, Santa Monica, CA 90405, Estados Unidos. Para cualquier tema sobre tus datos escríbenos a <b>legal@awasportstech.com</b>.</p>
+<h3 style="margin: 24px 0 6px; font-size: 20px">2. Qué datos recogemos en este sitio</h3>
+<ul style="margin: 0; padding-left: 20px"><li><b>Los que nos das en el formulario:</b> tu nombre, tu correo, si te anotas como atleta o fan, tu deporte, y la fecha y hora en que aceptaste esta política.</li><li><b>El canal por el que llegaste:</b> si entraste desde un enlace de nuestras redes o correos, el nombre de esa campaña (por ejemplo, "instagram").</li><li><b>Datos técnicos básicos:</b> como cualquier sitio web, el servicio que aloja esta página registra tu dirección IP y tipo de navegador por seguridad. No los usamos para identificarte.</li></ul>
+<p style="margin: 10px 0 0">Este sitio no usa cookies, publicidad ni herramientas de seguimiento. En la lista de espera no te pedimos datos de salud, de rendimiento ni otros datos sensibles.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">3. Para qué los usamos</h3>
-<ul style="margin: 0; padding-left: 20px"><li>Avisarte cuando Athletify esté disponible y darte acceso por etapas.</li><li>Enviarte novedades del lanzamiento y los beneficios para quienes se anotaron primero.</li><li>Saber qué canales de la campaña funcionan mejor, con cifras generales que no te identifican.</li></ul>
-<p style="margin: 10px 0 0">No vendemos ni alquilamos tus datos, y no los usamos para fines distintos a estos sin pedirte permiso antes.</p>
+<ul style="margin: 0; padding-left: 20px"><li>Avisarte cuando Athletify esté disponible y darte acceso por etapas.</li><li>Enviarte novedades del lanzamiento y los beneficios para quienes se anotaron primero.</li><li>Responder tus preguntas y solicitudes.</li><li>Saber qué canales de la campaña funcionan mejor, con cifras generales que no te identifican.</li></ul>
+<p style="margin: 10px 0 0">No vendemos ni alquilamos tus datos, no los usamos para publicidad de terceros y no los usamos para otros fines sin pedirte permiso antes.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">4. Por qué podemos usarlos</h3>
 <p style="margin: 0">Porque nos das tu consentimiento al marcar la casilla del formulario. Es libre y puedes retirarlo cuando quieras, sin que eso afecte lo que hicimos antes con tu autorización.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">5. Quién más accede a ellos</h3>
-<p style="margin: 0">Solo el equipo de Athletify que gestiona el lanzamiento y los proveedores que necesitamos para operar: Google, donde se guarda la lista, y el servicio que aloja esta página. Actúan como encargados y solo pueden usar tus datos para prestarnos ese servicio. Algunos de sus servidores están fuera del Ecuador; trabajamos con proveedores que ofrecen un nivel de protección adecuado, como exige la ley. También podríamos compartirlos con una autoridad si la ley nos lo exige.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">6. Cuánto tiempo los guardamos</h3>
+<p style="margin: 0">Solo el equipo de Athletify que gestiona el lanzamiento y los proveedores que necesitamos para operar: Google, donde se guarda la lista; GitHub, que aloja esta página; y GoDaddy, que administra el dominio. Actúan como encargados y solo pueden usar tus datos para prestarnos ese servicio. También podríamos compartirlos con una autoridad si la ley nos lo exige.</p>
+<h3 style="margin: 24px 0 6px; font-size: 20px">6. Transferencias fuera del Ecuador</h3>
+<p style="margin: 0">AWA Sports Tech Inc. está en Estados Unidos y nuestros proveedores tienen servidores fuera del Ecuador. Por eso tus datos pueden guardarse en Estados Unidos u otros países. Solo trabajamos con proveedores que ofrecen un nivel de protección adecuado y garantías contractuales, como exige la ley.</p>
+<h3 style="margin: 24px 0 6px; font-size: 20px">7. Cuánto tiempo los guardamos</h3>
 <p style="margin: 0">Hasta que termine el acceso por etapas al lanzamiento y como máximo 12 meses después, o antes si nos pides salir de la lista. Luego los eliminamos o los dejamos anónimos.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">7. Tus derechos</h3>
-<p style="margin: 0">Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos, oponerte a su uso, suspender su tratamiento o recibirlos en un formato que puedas llevar a otro lado. Escríbenos a <b>legal@awasportstech.com</b> desde el correo con el que te anotaste. Te respondemos en un máximo de 15 días. Para dejar de recibir nuestros correos también puedes usar el enlace que va en cada uno. Si no estás conforme con nuestra respuesta, puedes acudir a la Superintendencia de Protección de Datos Personales.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">8. Menores de edad</h3>
+<h3 style="margin: 24px 0 6px; font-size: 20px">8. Tus derechos</h3>
+<p style="margin: 0">Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos, oponerte a su uso, suspender su tratamiento o recibirlos en un formato que puedas llevar a otro lado. Escríbenos a <b>legal@awasportstech.com</b> desde el correo con el que te anotaste. Te respondemos en un máximo de 15 días. Para dejar de recibir nuestros correos también puedes usar el enlace que va en cada uno. Si no estás conforme con nuestra respuesta, puedes acudir a la Superintendencia de Protección de Datos Personales del Ecuador o a la autoridad de tu país.</p>
+<h3 style="margin: 24px 0 6px; font-size: 20px">9. Menores de edad</h3>
 <p style="margin: 0">Si tienes menos de 15 años, necesitas la autorización de tu madre, padre o representante legal antes de anotarte. Si nos enteramos de que se anotó un menor de 15 años sin esa autorización, eliminamos sus datos.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">9. Cómo los protegemos</h3>
+<h3 style="margin: 24px 0 6px; font-size: 20px">10. Cómo los protegemos</h3>
 <p style="margin: 0">El acceso a la lista está restringido a las personas que la necesitan, las conexiones van cifradas y usamos proveedores con estándares de seguridad reconocidos. Si ocurriera un incidente que afecte tus datos, te avisaremos y lo reportaremos a la autoridad en los plazos que indica la ley.</p>
-<h3 style="margin: 24px 0 6px; font-size: 20px">10. Cambios</h3>
+<h3 style="margin: 24px 0 6px; font-size: 20px">11. Cuando abra la plataforma: datos de tus dispositivos y apps</h3>
+<p style="margin: 0">Athletify se conectará con relojes, sensores y apps de entrenamiento y salud solo si tú lo autorizas, a través de la pantalla de permisos de cada servicio. Desde ahí podremos recibir datos como tus actividades, entrenamientos, sueño, frecuencia cardíaca y recuperación. Nuestros compromisos:</p>
+<ul style="margin: 8px 0 0; padding-left: 20px"><li>Te pediremos un consentimiento expreso, porque algunos de estos datos son de salud y la ley los considera sensibles.</li><li>Los usaremos solo para mostrarte tus métricas, análisis y recomendaciones, y para compartirlos con las personas que tú elijas.</li><li>Nunca los venderemos, no los usaremos para publicidad y no los entregaremos a terceros para sus propios fines.</li><li>Podrás desconectar cualquier servicio cuando quieras. Al hacerlo dejamos de recibir sus datos, y si nos lo pides o eliminas tu cuenta, borramos los que recibimos, salvo lo que la ley nos obligue a conservar.</li><li>Cada servicio conectado tiene su propia política de privacidad, que aplica a los datos que él guarda.</li></ul>
+<p style="margin: 10px 0 0">Antes del lanzamiento publicaremos la política de privacidad completa de la plataforma y sus términos de uso.</p>
+<h3 style="margin: 24px 0 6px; font-size: 20px">12. Cambios</h3>
 <p style="margin: 0">Si cambiamos esta política de forma importante, te avisaremos por correo antes de aplicar el cambio. Siempre verás arriba la fecha de la última actualización.</p>
 <button type="button" onClick="{{closePolicy}}" class="ath-btn ath-ui" style="--sh: #0B0F0E; margin-top: 28px; padding: 14px 26px; border-radius: 999px; background: #DFEF00; color: #0B0F0E; font-size: 16px; font-weight: 700; cursor: pointer">Entendido</button>
 </div>
