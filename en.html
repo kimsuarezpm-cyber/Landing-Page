@@ -380,13 +380,7 @@ header>a:first-child>span{font-size:22px!important}
 <label style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-bottom: 2px solid #0B0F0E; font-size: 13px; font-weight: 700">Your email
 <input class="ath-input" type="email" name="email" required="" placeholder="name@email.com" style="border: 0; background: transparent; padding: 4px 0; font: inherit; font-size: 22px; font-weight: 600; letter-spacing: 0; color: #0B0F0E; outline-color: #0B0F0E">
 </label>
-<label style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-bottom: 2px solid #0B0F0E; font-size: 13px; font-weight: 700">I’m signing up as
-<select name="perfil" required="" style="border: 0; background: transparent; padding: 4px 0; font: inherit; font-size: 22px; font-weight: 600; color: #0B0F0E">
-<option value="">Choose one</option>
-<option value="Atleta">Athlete</option>
-<option value="Fan">Fan</option>
-</select>
-</label>
+<input type="hidden" name="perfil" value="Atleta">
 <label style="display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-bottom: 2px solid #0B0F0E; font-size: 13px; font-weight: 700">Sport
 <select name="deporte" required="" style="border: 0; background: transparent; padding: 4px 0; font: inherit; font-size: 22px; font-weight: 600; color: #0B0F0E">
 <option value="">Choose one</option>
@@ -478,14 +472,14 @@ header>a:first-child>span{font-size:22px!important}
 <div role="dialog" aria-modal="true" aria-label="Privacy policy" style="position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(11,15,14,0.82); backdrop-filter: blur(6px)">
 <div class="ath-policy" style="position: relative; width: 100%; max-width: 760px; max-height: 88vh; overflow-y: auto; padding: clamp(28px, 4vw, 48px); border-radius: 24px; background: #FFFFFF; color: #0B0F0E; border: 2px solid #0B0F0E; box-shadow: 0 8px 0 #DFEF00; font-size: 15px; line-height: 1.65">
 <button type="button" onClick="{{closePolicy}}" aria-label="Close" class="ath-ui" style="position: sticky; top: 0; float: right; width: 44px; height: 44px; margin: -8px -8px 0 12px; border-radius: 50%; border: 2px solid #0B0F0E; background: #DFEF00; color: #0B0F0E; font-size: 22px; font-weight: 700; cursor: pointer">×</button>
-<span class="ath-ui" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #0B0F0E; color: #DFEF00; font-size: 12px; font-weight: 700">Last updated: December 1, 2026</span>
+<span class="ath-ui" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #0B0F0E; color: #DFEF00; font-size: 12px; font-weight: 700">Last updated: December 17, 2026</span>
 <h2 class="ath-disp" style="margin: 16px 0 8px; font-size: clamp(34px, 5vw, 52px)">Privacy policy</h2>
 <p style="margin: 0 0 12px; color: #3d4744">This policy explains, in plain language, what data we collect on this site (the Athletify waitlist), what we use it for and how you can control it. It also sets out how we will handle data from your devices and apps once the platform launches.</p>
 <p style="margin: 0 0 20px; color: #3d4744">We follow Ecuador's Organic Law on Personal Data Protection (LOPDP) and its regulations, and we respect the rights you have under the law of the country where you live.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">1. Who is responsible for your data</h3>
-<p style="margin: 0">AWA Sports Tech Inc., a Delaware corporation and the owner of Athletify, located at 2219 Main St., Unit #293, Santa Monica, CA 90405, United States. For anything related to your data, email us at <b>legal@awasportstech.com</b>.</p>
+<p style="margin: 0">AWA Sports Tech Inc., a Delaware corporation and the owner of Athletify, with its registered address at 1521 Concord Pike, Suite 201, Wilmington, DE 19803, United States. For anything related to your data, email us at <b>legal@awasportstech.com</b>.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">2. What data we collect on this site</h3>
-<ul style="margin: 0; padding-left: 20px"><li><b>What you give us in the form:</b> your name, your email, whether you sign up as an athlete or a fan, your sport, and the date and time you accepted this policy.</li><li><b>How you found us:</b> if you came from a link in our social media or emails, the name of that campaign (for example, "instagram").</li><li><b>Basic technical data:</b> like any website, the service that hosts this page logs your IP address and browser type for security. We don't use it to identify you.</li></ul>
+<ul style="margin: 0; padding-left: 20px"><li><b>What you give us in the form:</b> your name, your email, your sport, and the date and time you accepted this policy.</li><li><b>How you found us:</b> if you came from a link in our social media or emails, the name of that campaign (for example, "instagram").</li><li><b>Basic technical data:</b> like any website, the service that hosts this page logs your IP address and browser type for security. We don't use it to identify you.</li></ul>
 <p style="margin: 10px 0 0">This site doesn't use cookies, ads or tracking tools. The waitlist doesn't ask for health, performance or other sensitive data.</p>
 <h3 style="margin: 24px 0 6px; font-size: 20px">3. What we use it for</h3>
 <ul style="margin: 0; padding-left: 20px"><li>To let you know when Athletify is available and give you access in stages.</li><li>To send you launch updates and the perks for early sign-ups.</li><li>To answer your questions and requests.</li><li>To understand which campaign channels work best, using aggregate numbers that don't identify you.</li></ul>
